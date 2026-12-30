@@ -35,11 +35,11 @@ Frontend Demo – Completed
 ### 🏠 1. Homepage
 ![Homepage](homepage.png)
 
-### 🛍️ 2. Products
-![Products](products.png)
+### 🛍️ 2. Register Page
+![Products](register.png)
 
-### 💗 3. Wishlist
-![Wishlist](wishlist.png)
+### 💗 3. Login Page
+![Wishlist](login.png)
 
 ### 🛒 4. Shopping Cart
 ![Shopping Cart](cart.png)
