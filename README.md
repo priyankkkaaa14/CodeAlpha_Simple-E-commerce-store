@@ -30,4 +30,19 @@ Priyanka
 ## 🚀 Project Status
 Frontend Demo – Completed
 
+## 📸 Shopora – Project Screenshots
 
+### 🏠 1. Homepage
+![Homepage](homepage.png)
+
+### 🛍️ 2. Products
+![Products](products.png)
+
+### 💗 3. Wishlist
+![Wishlist](wishlist.png)
+
+### 🛒 4. Shopping Cart
+![Shopping Cart](cart.png)
+
+### 💳 5. Checkout
+![Checkout](checkout.png)
