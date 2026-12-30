@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Shopora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="account-page">
+
+    <div class="checkout-container">
+
+        <h1 class="logo">Shopora<span>.</span></h1>
+        <h2>Complete Your Order 💗</h2>
+
+        <div class="checkout-grid">
+
+            <section class="checkout-card">
+                <h3>📦 Delivery Information</h3>
+
+                <form id="checkoutForm">
+
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name" required>
+
+                    <label>Email</label>
+                    <input type="email" placeholder="Your email" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" pattern="[0-9]{10}"
+                           placeholder="10-digit mobile number" required>
+
+                    <label>Delivery Address</label>
+                    <textarea placeholder="House number, street, area"
+                              required></textarea>
+
+                    <label>City</label>
+                    <input type="text" placeholder="Your city" required>
+
+                    <label>PIN Code</label>
+                    <input type="text" pattern="[0-9]{6}"
+                           placeholder="6-digit PIN code" required>
+
+                    <label>Payment Method</label>
+                    <select required>
+                        <option value="">Choose payment method</option>
+                        <option value="cod">Cash on Delivery (Demo)</option>
+                        <option value="online">Online Payment (Demo only)</option>
+                    </select>
+
+                    <button class="account-btn" type="submit">
+                        Place Order →
+                    </button>
+
+                </form>
+            </section>
+
+            <section class="checkout-card">
+                <h3>🛍️ Order Summary</h3>
+
+                <div id="checkout-items"></div>
+
+                <div class="checkout-total">
+                    Total: ₹<span id="checkout-total">0</span>
+                </div>
+            </section>
+
+        </div>
+
+        <a href="index.html" class="back-home">
+            ← Continue Shopping
+        </a>
+
+    </div>
+
+    <script src="shopora-pages.js"></script>
+</body>
+</html>
