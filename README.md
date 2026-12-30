@@ -30,7 +30,4 @@ Priyanka
 ## 🚀 Project Status
 Frontend Demo – Completed
 
-## 📸 Shopora Screenshots
-
-![Shopora Homepage](homepage.png)
 
